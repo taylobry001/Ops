@@ -1,29 +1,21 @@
-#Imports a basic statement
-import time
+A1= "Calculator program"
+name= "Bryson Taylor"
+dates= "8/20/25"
 
-#Using Variables to store numbers
-Carribean=  400000000
-Africa=  250473567
-SAmerica= 438336758
-NAmerica= 617975305
-CAmerica= 185367242
+print(f"Assignment 1: {A1}")
+print(f"student name: {name}")
+print(f"Date: {dates}")
+print()
+print("This program demonstrates the use of arithmetic operators in Python.")
+print()
+n1= 60
+n2= 7
+n3= 33
+n4= 66
+n5= 20
+n6= 40
 
-#Creates arithmetic operations and solves them
-SN= SAmerica + NAmerica
-NC= NAmerica+ Carribean
-SC= SAmerica+CAmerica
-AfricaCarri= Africa+Carribean
-SCarri= SAmerica + Carribean
-Total_Population= SAmerica + Carribean + NAmerica+ Africa +CAmerica
-
-print("Starting Equation")
-#Start of print sequence
-time.sleep(2.5)
-print("Solving math.")
-time.sleep(3.5)
-print("Solving math..")
-time.sleep(4)
-print("Solving math...")
-
-print(f"Answer = {Total_Population}")
-print("Complete")
+print(f"Addition:{n1+n2}")
+print(f"Subtraction:{n3-n4}")
+print(f"Multiplication:{n5*n6}")
+print(f"Division:{n1/n5}")
